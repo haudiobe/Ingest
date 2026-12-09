@@ -28,3 +28,5 @@ dashif/specs-builder@sha256:22b35126c1261ade860913d1d035bce0a50f3884a45f32a6803c
 For a non-interactive build (for example in a script) set `OPTS` to an empty value: `OPTS= ./build.sh`.
 
 The HTML output is identical for identical input. The PDF differs between runs only in its creation timestamps.
+
+The pin applies to local builds only. The GitHub Actions workflows that build pull requests and publish the `master` branch use a different image (`ghcr.io/dash-industry-forum/dashif-specs:latest`), which is not pinned.
