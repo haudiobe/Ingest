@@ -617,7 +617,7 @@ The ingest source transmits media content to the receiving entity using HTTP
 POST or PUT. The receiving entity listens for content at the [=publishing_point_URL=]
 that is known by both the ingest source and receiving entity. The [=POST_URL=]
 may contain an extended path to identify the stream name, switching set or
-fragment, added by the ingest source. It is assumed that the ingest source
+fragment, which may be added by the ingest source. It is assumed that the ingest source
 can retrieve these paths and use them.
 
 In Interface-1, the container format is based on CMAF, conforming to the track
